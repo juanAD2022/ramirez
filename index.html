@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Un álbum de recuerdos preparado especialmente para Karime Ramírez." />
+    <title>Para Karime Ramírez · Nuestra gran aventura</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- GSAP mejora las secuencias; la página conserva un fallback CSS si no hay conexión. -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <div class="site-shell">
+      <header class="topbar" data-animate="topbar">
+        <a class="brand" href="#inicio" aria-label="Volver al inicio">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>
+            <strong>Karime</strong>
+            <small>Ramírez memories</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Abrir menú</span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+          <a class="is-active" href="#inicio">Inicio</a>
+          <a href="#capitulos">Capítulos</a>
+          <a href="#galeria">Galería</a>
+          <a href="#mensaje">Mensaje</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <span class="date-stamp">Una historia para guardar</span>
+          <button class="audio-toggle" id="audio-toggle" type="button" aria-pressed="false" aria-label="Activar música">
+            <span class="audio-icon" aria-hidden="true">▶</span>
+            <span class="audio-label">Activar música</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="contenido">
+        <section class="hero section-frame" id="inicio" aria-labelledby="hero-title">
+          <div class="hero-copy" data-animate="hero-copy">
+            <p class="eyebrow">Álbum especial · edición Ramírez</p>
+            <h1 id="hero-title">Nuestra gran<br /><em>aventura</em></h1>
+            <p class="hero-lede">Un pequeño recorrido por las personas, las risas y los momentos que hacen tan especial tu historia.</p>
+            <a class="button button-primary" href="#capitulos">Abrir el álbum <span aria-hidden="true">↘</span></a>
+          </div>
+
+          <div class="hero-stage" aria-label="Foto principal de Karime y Felipe">
+            <img class="sphere-orbit sphere-one" src="img/esfera_1.webp" alt="" aria-hidden="true" />
+            <img class="sphere-orbit sphere-four" src="img/esfera_4.webp" alt="" aria-hidden="true" />
+            <img class="sphere-orbit sphere-seven" src="img/esfera_7.webp" alt="" aria-hidden="true" />
+            <div class="hero-card card-tilt" data-tilt>
+              <div class="card-label">Capítulo destacado</div>
+              <img src="img/felipe/Captura de pantalla 2026-12-11 160714.webp" alt="Karime y Felipe compartiendo un momento juntos" />
+              <img class="hero-cloud hero-cloud-front" src="img/nube.webp" alt="" aria-hidden="true" />
+              <div class="hero-card-footer">
+                <span>Karime &amp; Felipe</span>
+                <strong>01</strong>
+              </div>
+            </div>
+            <div class="hero-sticker" aria-hidden="true">Hecho<br />con cariño</div>
+          </div>
+
+          <div class="hero-note" data-animate="hero-note">
+            <span class="note-line"></span>
+            <p>Para vos,<br /><strong>Ramírez.</strong></p>
+          </div>
+        </section>
+
+        <section class="chapters section-frame" id="capitulos" aria-labelledby="chapters-title">
+          <div class="section-heading" data-animate="section-heading">
+            <div>
+              <p class="eyebrow">La colección</p>
+              <h2 id="chapters-title">Capítulos de una<br /><em>historia compartida</em></h2>
+            </div>
+            <p class="section-intro">Cada imagen guarda una escena distinta. Elegí un capítulo para empezar a recorrerla.</p>
+          </div>
+
+          <div class="chapter-rail" role="list" aria-label="Capítulos del álbum">
+            <article class="chapter-card chapter-card-featured" role="listitem" data-category="ramirez" data-animate="chapter-card">
+              <div class="chapter-image"><img src="img/ramirez/Captura de pantalla 2026-12-11 161252.webp" alt="Karime en un paisaje de montaña" loading="lazy" /></div>
+              <div class="chapter-content"><span>01 · Ramírez</span><h3>El comienzo</h3><p>Una historia que arranca con curiosidad y aventura.</p><button class="text-button" type="button" data-filter="ramirez">Ver recuerdos <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="chapter-card" role="listitem" data-category="felipe" data-animate="chapter-card">
+              <div class="chapter-image"><img src="img/felipe/Captura de pantalla 2026-12-11 160823.webp" alt="Karime y Felipe observando un paisaje" loading="lazy" /></div>
+              <div class="chapter-content"><span>02 · Dos</span><h3>Momentos juntos</h3><p>Risas, viajes y ese lugar donde todo se siente más lindo.</p><button class="text-button" type="button" data-filter="felipe">Ver recuerdos <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="chapter-card" role="listitem" data-category="familia" data-animate="chapter-card">
+              <div class="chapter-image"><img src="img/familia/Captura de pantalla 2026-12-11 160850.webp" alt="Karime en una celebración familiar" loading="lazy" /></div>
+              <div class="chapter-content"><span>03 · Raíces</span><h3>La familia</h3><p>Las personas que convierten cualquier día en recuerdo.</p><button class="text-button" type="button" data-filter="familia">Ver recuerdos <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="chapter-card" role="listitem" data-category="otros" data-animate="chapter-card">
+              <div class="chapter-image"><img src="img/otros/Captura de pantalla 2026-12-11 160925.webp" alt="Personas celebrando alrededor de una torta" loading="lazy" /></div>
+              <div class="chapter-content"><span>04 · Sin guion</span><h3>Las ocurrencias</h3><p>Porque las mejores escenas muchas veces no estaban planeadas.</p><button class="text-button" type="button" data-filter="otros">Ver recuerdos <span aria-hidden="true">↗</span></button></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="gallery section-frame" id="galeria" aria-labelledby="gallery-title">
+          <div class="section-heading gallery-heading">
+            <div>
+              <p class="eyebrow">Galería de recuerdos</p>
+              <h2 id="gallery-title">Postales de<br /><em>nuestra memoria</em></h2>
+            </div>
+            <div class="filter-group" role="group" aria-label="Filtrar recuerdos">
+              <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+              <button class="filter-button" type="button" data-filter="ramirez" aria-pressed="false">Ramírez</button>
+              <button class="filter-button" type="button" data-filter="felipe" aria-pressed="false">Karime + Felipe</button>
+              <button class="filter-button" type="button" data-filter="familia" aria-pressed="false">Familia</button>
+              <button class="filter-button" type="button" data-filter="otros" aria-pressed="false">Otros</button>
+            </div>
+          </div>
+          <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="message section-frame" id="mensaje" aria-labelledby="message-title">
+          <div class="message-card" data-animate="message-card">
+            <div class="message-orbit" aria-hidden="true">✦</div>
+            <p class="eyebrow">Último capítulo</p>
+            <h2 id="message-title">Para vos,<br /><em>Karime</em></h2>
+            <div class="message-copy">
+              <p>Hay personas que hacen que los días tengan otra luz. Esta página es una forma chiquita de guardar algunas de esas escenas y recordarte cuánto se te quiere.</p>
+              <p>Que nunca te falten motivos para reírte, lugares nuevos para descubrir y gente que celebre tenerte cerca.</p>
+              <p class="signature">Con cariño,<br /><strong>tu gente.</strong></p>
+            </div>
+            <a class="button button-secondary" href="#inicio">Volver al comienzo <span aria-hidden="true">↑</span></a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer section-frame">
+        <p>Un álbum hecho para Karime Ramírez.</p>
+        <p>© <span id="current-year"></span> · Con cariño</p>
+      </footer>
+      <audio class="background-audio" id="background-audio" preload="metadata" autoplay loop aria-label="Música de fondo">
+        <source src="audio/Mi Corazon Encantado - Dragon Ball GT Letra (2).mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+
+    <dialog class="photo-dialog" id="photo-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Cerrar foto">×</button>
+      <div class="dialog-image-wrap"><img id="dialog-image" src="" alt="" /></div>
+      <div class="dialog-caption"><p class="eyebrow" id="dialog-category">Recuerdo</p><h2 id="dialog-title">Momento especial</h2><p id="dialog-text"></p></div>
+    </dialog>
+  </body>
+</html>
